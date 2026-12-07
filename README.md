@@ -347,7 +347,7 @@ Línea de trabajo en IA aplicada a ciberseguridad.
 
 <div align="center">
 
-<a href="https://open.spotify.com/user/tk66pigio9j0c5laq4tp64cp">
+<a href="https://open.spotify.com/user/tk66pigio9j0c5laq4tp64cpr">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=tk66pigio9j0c5laq4tp64cpr&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false&bar_color=e5383b&bar_color_cover=false" alt="Spotify Now Playing" />
 </a>
 
