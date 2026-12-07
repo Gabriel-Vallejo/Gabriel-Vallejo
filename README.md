@@ -1,26 +1,27 @@
-<div align="center">
+ <div align="center">
 
 <img src="banner.png" width="100%" alt="Gabriel Vallejo" />
+
 Gabriel Vallejo
+
 Software Engineering · AI · Systems
-Estudiante de Ingeniería Informática · Universidad de Salamanca
 
-<br/>
+Ingeniería Informática · Universidad de Salamanca
 
-<a href="https://github.com/Gabriel-Vallejo">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://gabriel-vallejo.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-E5383B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:gabrivallejo@hotmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
-</a>
-
-<br/><br/>
+<p>
+  <a href="https://github.com/Gabriel-Vallejo">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://gabriel-vallejo.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-E5383B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:gabrivallejo@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 <img src="https://img.shields.io/badge/LOCATION-Salamanca%2C%20Spain-85817F?style=flat-square" alt="Location" />
 <img src="https://img.shields.io/badge/FOCUS-Software%20%7C%20AI%20%7C%20Systems-E5383B?style=flat-square" alt="Focus" />
@@ -28,140 +29,332 @@ Estudiante de Ingeniería Informática · Universidad de Salamanca
 </div>
 
 👋 Sobre mí
+
 Soy estudiante de segundo curso de Ingeniería Informática en la Universidad de Salamanca (USAL).
 
-Me interesa construir software que conecte distintas áreas de la informática: sistemas, desarrollo full-stack, inteligencia artificial y automatización.
+Me interesa el desarrollo de software, la inteligencia artificial aplicada y la automatización. Disfruto construyendo proyectos propios que conectan distintas áreas de la informática: desde programación de bajo nivel y sistemas Linux hasta aplicaciones full-stack, visión artificial y Machine Learning.
 
-Disfruto especialmente trabajando en proyectos propios, desde el diseño de su arquitectura hasta su implementación, pruebas y evolución.
+Mi forma de trabajar consiste en entender el problema, diseñar una arquitectura, evaluar alternativas y construir soluciones que pueda utilizar, probar y mejorar.
+
+Áreas que me interesan:
+
+🧠 Inteligencia artificial, Machine Learning y modelos locales.
+
+⚙️ Backend, arquitectura de software y automatización.
+
+🖥️ Sistemas Linux, programación de bajo nivel y herramientas.
+
+👁️ Visión artificial y aplicaciones prácticas de IA.
+
+📍 Salamanca, España
 
 🚀 Proyectos
+
+Proyectos personales y académicos en los que trabajo o he trabajado, con especial atención a su arquitectura e implementación.
+
+⭐ Proyecto insignia
+
 <div align="center">
+
 🐟 Trucha OS
-Mi proyecto insignia · Linux · RAG · Systems
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+Personal Linux Environment · Local AI · Systems
 
-</div>
-
-Entorno Linux de autor basado en CachyOS/Arch y Ubuntu/Pop!_OS, con herramientas propias, personalización del escritorio y un asistente local basado en recuperación de información.
-- Trucha Copilot: sistema RAG local que recupera fragmentos relevantes de apuntes y genera respuestas citando sus fuentes.
-- Índice incremental: almacenamiento SQLite y recuperación semántica mediante embeddings.
-- Integración de sistemas: scripts, automatizaciones y herramientas propias.
-- Instalador y comprobaciones para dos familias de distribuciones.
-<badge color="success">Open Source · MIT</badge>
-
-<div align="center">
-
-<a href="https://github.com/Gabriel-Vallejo/trucha-os">   <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver Trucha OS" /> </a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
 
 </div>
 
+Entorno Linux de autor basado en CachyOS/Arch y Ubuntu/Pop!_OS. Integra personalización del escritorio, herramientas propias y componentes orientados a productividad y desarrollo.
+
+Componentes principales:
+
+Trucha Copilot: asistente RAG local con Ollama, recuperación semántica y respuestas con referencias a las notas originales.
+
+Índice incremental: embeddings y almacenamiento SQLite para recuperar información local.
+
+Integración de sistemas: scripts, utilidades y automatizaciones propias.
+
+Trucha Lab: espacio de práctica de CTF y gestión de laboratorios locales.
+
+Instalador y comprobaciones para dos familias de distribuciones.
+
+<sub>Estado: proyecto activo · Acceso: código abierto · Licencia: MIT</sub>
+
 <div align="center">
+
+<a href="https://github.com/Gabriel-Vallejo/trucha-os">
+  <img src="https://img.shields.io/badge/EXPLORE%20TRUCHA%20OS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explorar Trucha OS" />
+</a>
+
+</div>
+
+🏆 Proyectos destacados
+
 👗 Style & Scent Engine
-Recomendación de perfumes · Computer Vision · Full-stack
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<div align="center">
+
+Full-stack · Computer Vision · Recommendation Systems
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/CLIP-Hugging%20Face-FFD21E?style=flat-square" />
 
 </div>
 
 Aplicación que recomienda perfumes de una colección personal según la ropa elegida.
-- Backend REST con Java, Spring Boot y MySQL, con modelo de datos normalizado en tercera forma normal.
-- 198 reglas de sinergia entre color, estilo y familias olfativas.
-- Análisis del color dominante mediante k-means en espacio Lab y distancia CIEDE2000.
-- Clasificación zero-shot de prendas mediante CLIP.
-- Aplicación móvil con React Native y Expo.
-- Integración continua con 31 tests Java y comprobaciones de backend y visión.
-<badge color="success">Terminado · Open Source · MIT</badge>
+
+Backend REST con Java, Spring Boot y MySQL, con modelo de datos normalizado en tercera forma normal.
+
+198 reglas de sinergia entre color, estilo y familias olfativas.
+
+Análisis del color dominante mediante k-means en espacio Lab y distancia CIEDE2000.
+
+Clasificación zero-shot de prendas mediante CLIP.
+
+Aplicación móvil con React Native y Expo.
+
+Integración continua con 31 tests Java y comprobaciones de backend y visión.
+
+<sub>Estado: terminado · Acceso: código abierto · Licencia: MIT</sub>
 
 <div align="center">
 
-<a href="https://github.com/Gabriel-Vallejo/style-scent-engine">   <img src="https://img.shields.io/badge/REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio" /> </a> <a href="https://github.com/Gabriel-Vallejo/style-scent-engine/releases">   <img src="https://img.shields.io/badge/RELEASES-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Versiones" /> </a>
+<a href="https://github.com/Gabriel-Vallejo/style-scent-engine">
+  <img src="https://img.shields.io/badge/REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio" />
+</a>
+<a href="https://github.com/Gabriel-Vallejo/style-scent-engine/releases">
+  <img src="https://img.shields.io/badge/RELEASES-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Versiones" />
+</a>
 
 </div>
 
-<div align="center">
 🔬 Clasificador de tumores mamarios
-Machine Learning · Clasificación binaria
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<div align="center">
+
+Machine Learning · Binary Classification
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 
 </div>
 
-Proyecto académico de Machine Learning para clasificar tumores como benignos o malignos utilizando Breast Cancer Wisconsin (Diagnostic).
-- Preprocesamiento mediante estandarización Z-score.
-- Validación cruzada estratificada.
-- Comparación de seis modelos: kNN, SVM lineal y RBF, árbol de decisión, regresión logística y perceptrón multicapa.
-- Evaluación con especial atención al recall de la clase maligna.
+Proyecto académico de Machine Learning para clasificar tumores como benignos o malignos utilizando el dataset Breast Cancer Wisconsin (Diagnostic).
+
+Preprocesamiento mediante estandarización Z-score.
+
+Validación cruzada estratificada.
+
+Comparación de seis modelos: kNN, SVM lineal y RBF, árbol de decisión, regresión logística y perceptrón multicapa.
+
+Evaluación con especial atención al recall de la clase maligna.
+
 Resultados documentados del SVM lineal:
 
 <div align="center">
-AUC	Recall	Accuracy
-0.9964	0.98	0.9825</div>
+
+AUC
+
+Recall
+
+Accuracy
+
+0.9964
+
+0.98
+
+0.9825
+
+</div>
 
 <sub>Resultados sobre el dataset utilizado; no representan validación clínica.</sub>
 
 <div align="center">
 
-<a href="https://github.com/Gabriel-Vallejo/breast-cancer-ml-classifier">   <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver clasificador" /> </a>
+<a href="https://github.com/Gabriel-Vallejo/breast-cancer-ml-classifier">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto" />
+</a>
 
 </div>
 
-🧩 Otros proyectos
-Proyecto	Descripción	Tecnologías
-🏋️ Forja	Aplicación de entrenamiento de fuerza con planificación de rutinas mediante programación por restricciones. Versión pública de referencia: v0.1.11.	Java · Spring Boot · React Native · MySQL · OR-Tools CP-SAT
-🎮 Fangames Launcher	Launcher multiplataforma para organizar y ejecutar fangames. Evolucionó a partir de herramientas de Trucha OS.	Python · Linux · Windows
-🛠️ En desarrollo
-👗 Style & Scent Engine v2
+🔧 Otros proyectos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+🏋️ Forja
+
+Training · Constraint Optimization
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white" />
+
+Aplicación de entrenamiento de fuerza que genera rutinas teniendo en cuenta material, preferencias y restricciones configuradas.
+
+Planificación con OR-Tools CP-SAT.
+
+Backend Spring Boot y MySQL.
+
+Aplicación móvil React Native.
+
+Registro y funcionamiento offline.
+
+Versión pública de referencia: v0.1.11.
+
+<img src="https://img.shields.io/badge/REPOSITORY-181717?style=flat-square&logo=github" />
+
+</td>
+<td width="50%" valign="top">
+
+🎮 Fangames Launcher
+
+Desktop · Cross-platform
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
+
+Launcher multiplataforma para organizar y ejecutar fangames.
+
+Organización de juegos y recursos.
+
+Desarrollo multiplataforma.
+
+Evolución a partir de herramientas creadas inicialmente en Trucha OS.
+
+<img src="https://img.shields.io/badge/REPOSITORY-181717?style=flat-square&logo=github" />
+
+</td>
+</tr>
+</table>
+
+🧪 En el laboratorio
+
+Proyectos y líneas de trabajo que estoy explorando, sin presentarlos como productos terminados.
+
+Proyecto
+
+Área
+
+Estado
+
+Style & Scent Engine v2
+
+Visión artificial · Virtual try-on · Recomendación
+
+<img src="https://img.shields.io/badge/En%20desarrollo-E5A000?style=flat-square" />
+
+Cazatimos
+
+Automatización · Seguridad
+
+<img src="https://img.shields.io/badge/Fase%200-85817F?style=flat-square" />
+
+CTF Brain
+
+IA · Ciberseguridad
+
+<img src="https://img.shields.io/badge/Fase%200-85817F?style=flat-square" />
+
+Style & Scent Engine v2
+
 Reconstrucción independiente de Style & Scent Engine, desarrollada desde cero.
-- Medición de prendas.
-- Prueba virtual de outfits.
-- Recomendaciones de perfumes.
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-E5A000?style=flat-square" /> <img src="https://img.shields.io/badge/ACCESS-PRIVATE-85817F?style=flat-square" />
+
+Medición de prendas.
+
+Prueba virtual de outfits.
+
+Recomendaciones de perfumes.
+
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-E5A000?style=flat-square" />
+<img src="https://img.shields.io/badge/ACCESS-PRIVATE-85817F?style=flat-square" />
 
 🎓 Formación y certificaciones
-<details> <summary><b>Formación académica</b></summary>
-- Grado en Ingeniería Informática · Universidad de Salamanca · 2025 – actualidad · 2.º curso.
+
+<details>
+<summary><b>Formación académica</b></summary>
+
+Grado en Ingeniería Informática · Universidad de Salamanca · 2025 – actualidad · 2.º curso.
+
 </details>
 
-<details> <summary><b>Certificaciones</b></summary>
-- B2 First – Cambridge English · Cambridge University Press & Assessment · Julio 2023.
-  - Verificación de credencial
-- Inteligencia Artificial: Aprendizaje Automático y Redes Neuronales · Universidad de Salamanca · Marzo 2026 · 30 horas · 2 ECTS.
-- Programación en Python · Universidad de Salamanca · Julio 2026 · 30 horas · 2 ECTS.
+<details>
+<summary><b>Certificaciones</b></summary>
+
+B2 First – Cambridge English · Cambridge University Press & Assessment · Julio 2023.
+
+Verificación de credencial
+
+Inteligencia Artificial: Aprendizaje Automático y Redes Neuronales · Universidad de Salamanca · Marzo 2026 · 30 horas · 2 ECTS.
+
+Programación en Python · Universidad de Salamanca · Julio 2026 · 30 horas · 2 ECTS.
+
 </details>
 
-<details> <summary><b>Participación</b></summary>
-- Talent4Cyber 2026 · Conjunto del Ciberespacio · Participación con el equipo Ingenebrios · 14–15 de octubre de 2026.
+<details>
+<summary><b>Participación</b></summary>
+
+Talent4Cyber 2026 · Conjunto del Ciberespacio · Participación con el equipo Ingenebrios · 14–15 de octubre de 2026.
+
 </details>
 
-💻 Stack tecnológico
+🧰 Tecnologías y herramientas
+
 <div align="center">
+
 Lenguajes
-<img src="https://skillicons.dev/icons?i=c,java,py,js,ts,mysql,bash,html,css" alt="C, Java, Python, JavaScript, TypeScript, MySQL, Bash, HTML y CSS" />
+
+<img src="https://skillicons.dev/icons?i=c,java,py,js,ts,mysql,matlab,bash,html,css" alt="C, Java, Python, JavaScript, TypeScript, MySQL, MATLAB, Bash, HTML y CSS" />
+
+<img src="https://img.shields.io/badge/Verilog-4B275F?style=flat-square" />
+<img src="https://img.shields.io/badge/Assembly-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Motorola%206809-555555?style=flat-square" />
+
 Backend y desarrollo
-<img src="https://skillicons.dev/icons?i=spring,fastapi,react" alt="Spring Boot, FastAPI y React" />
+
+<img src="https://skillicons.dev/icons?i=spring,fastapi,react,docker" alt="Spring Boot, FastAPI, React y Docker" />
+
 Inteligencia artificial y Machine Learning
-<img src="https://skillicons.dev/icons?i=sklearn,opencv,pytorch" alt="Scikit-learn, OpenCV y PyTorch" /> <img src="https://img.shields.io/badge/CLIP-Hugging%20Face-FFD21E?style=flat-square" alt="CLIP" /> <img src="https://img.shields.io/badge/Ollama-Local%20AI-black?style=flat-square&logo=ollama" alt="Ollama" />
+
+<img src="https://skillicons.dev/icons?i=sklearn,opencv,pytorch" alt="Scikit-learn, OpenCV y PyTorch" />
+<img src="https://img.shields.io/badge/CLIP-Hugging%20Face-FFD21E?style=flat-square" />
+<img src="https://img.shields.io/badge/Ollama-Local%20AI-black?style=flat-square&logo=ollama" />
+
 Sistemas e infraestructura
-<img src="https://skillicons.dev/icons?i=linux,docker,githubactions,ubuntu,debian" alt="Linux, Docker, GitHub Actions, Ubuntu y Debian" />
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,githubactions" alt="Linux, Ubuntu, Debian, Docker y GitHub Actions" />
+
 Herramientas
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,obsidian" alt="Git, GitHub, VS Code y Obsidian" />
 
 </div>
 
 📫 Contacto
+
 <div align="center">
 
-¿Tienes una idea, proyecto o propuesta? Puedes encontrarme aquí:
+¿Tienes una idea, proyecto o propuesta? Hablemos.
 
 <br/>
 
-<a href="mailto:gabrivallejo@hotmail.com">   <img src="https://img.shields.io/badge/Email-gabrivallejo%40hotmail.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /> </a>
-
-<a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/">   <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Vallejo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a>
-
-<a href="https://github.com/Gabriel-Vallejo">
-  <img src="https://img.shields.io/badge/GitHub-Gabriel--Vallejo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<a href="mailto:gabrivallejo@hotmail.com">
+  <img src="https://img.shields.io/badge/Email-gabrivallejo%40hotmail.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/">
+  <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Vallejo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <br/><br/>
