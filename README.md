@@ -13,6 +13,7 @@
   <a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://gabriel-vallejo.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-E5383B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:gabrivallejo@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+  <a href="CV_Gabriel_Vallejo.pdf"><img src="https://img.shields.io/badge/CV-PDF-E5383B?style=for-the-badge&logo=readme&logoColor=white" alt="Descargar CV en PDF" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/LOCATION-Salamanca%2C%20Spain-85817F?style=flat-square" alt="Location" />
@@ -358,6 +359,8 @@ Línea de trabajo en IA aplicada a ciberseguridad.
 <div align="center">
 
 **¿Tienes una idea, proyecto o propuesta? Hablemos.**
+
+Busco prácticas, beca o puesto junior (Python / backend). 📄 [**Mira mi CV**](CV_Gabriel_Vallejo.pdf)
 
 <p>
   <a href="mailto:gabrivallejo@hotmail.com"><img src="https://img.shields.io/badge/Email-gabrivallejo%40hotmail.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
