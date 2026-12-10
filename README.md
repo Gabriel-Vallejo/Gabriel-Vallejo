@@ -370,7 +370,7 @@ Busco prácticas, beca o puesto junior (Python / backend).
   <a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/">
     <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Vallejo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="PEGA_AQUI_TU_ENLACE_DE_AI_LOUNGE">
+  <a href="https://ai.lounge.ai/@gabriel-vallejo">
     <img src="https://img.shields.io/badge/AI%20Lounge-Community-6A45B8?style=for-the-badge" alt="AI Lounge" />
   </a>
 </p>
