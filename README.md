@@ -360,13 +360,23 @@ Línea de trabajo en IA aplicada a ciberseguridad.
 
 **¿Tienes una idea, proyecto o propuesta? Hablemos.**
 
-Busco prácticas, beca o puesto junior (Python / backend). 📄 [**Mira mi CV**](CV_Gabriel_Vallejo.pdf)
+Busco prácticas, beca o puesto junior (Python / backend).
+📄 [**Mira mi CV**](CV_Gabriel_Vallejo.pdf)
 
 <p>
-  <a href="mailto:gabrivallejo@hotmail.com"><img src="https://img.shields.io/badge/Email-gabrivallejo%40hotmail.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/"><img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Vallejo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gabrivallejo@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-gabrivallejo%40hotmail.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/gabriel-vallejo-garcía-6a3b823b4/">
+    <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Vallejo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="PEGA_AQUI_TU_ENLACE_DE_AI_LOUNGE">
+    <img src="https://img.shields.io/badge/AI%20Lounge-Community-6A45B8?style=for-the-badge" alt="AI Lounge" />
+  </a>
 </p>
 
-<a href="https://gabriel-vallejo.github.io/portfolio/"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-E5383B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
+<a href="https://gabriel-vallejo.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-E5383B?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" />
+</a>
 
 </div>
